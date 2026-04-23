@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="40k Codex">
+  <title>40k Codex</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header id="app-header">
+    <button id="back-btn" aria-label="Back" hidden>&#x2190;</button>
+    <h1 id="app-title">40k Codex</h1>
+    <button id="search-btn" aria-label="Search">&#x1F50D;</button>
+  </header>
+
+  <div id="search-bar" hidden>
+    <input id="search-input" type="search" placeholder="Search datasheets, rules, stratagems..." autocomplete="off">
+  </div>
+
+  <main id="app-main">
+    <div id="loading" class="loading">Loading data…</div>
+  </main>
+
+  <footer id="app-footer">
+    <span id="last-update"></span>
+    <span class="attrib">Data powered by <a href="https://wahapedia.ru" target="_blank" rel="noopener">Wahapedia</a></span>
+  </footer>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
